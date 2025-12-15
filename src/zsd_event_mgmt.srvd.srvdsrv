@@ -1,0 +1,4 @@
+@EndUserText.label: 'Event Management Service'
+define service ZSD_EVENT_MGMT {
+  expose ZC_EVENTS as Events;
+}
